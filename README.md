@@ -1,0 +1,1 @@
+# UGWIKI-assets
